@@ -31,11 +31,28 @@ export class SIEQuickLinks extends SIEElement {
       }
       button { padding: 6px; min-height: 56px; }
       .icon { width: 38px; height: 38px; }
-      @media(max-width: 1000px) {
-        nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      
+      @media(max-width: 1024px) {
+        nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 16px; }
+        button { min-height: 50px; padding: 8px; font-size: 13px; }
       }
+      
+      @media(max-width: 768px) {
+        nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 14px; }
+        button { min-height: 48px; padding: 6px; font-size: 12px; }
+        .icon { width: 32px; height: 32px; }
+      }
+      
       @media(max-width: 600px) {
-        button { flex-direction: column; font-size: 12px; }
+        nav { gap: 8px; padding: 12px; }
+        button { flex-direction: column; min-height: 44px; padding: 6px; font-size: 11px; }
+        .icon { width: 28px; height: 28px; }
+      }
+      
+      @media(max-width: 480px) {
+        nav { gap: 6px; padding: 10px; }
+        button { min-height: 40px; padding: 4px; font-size: 10px; }
+        .icon { width: 24px; height: 24px; }
       }
     `);
 

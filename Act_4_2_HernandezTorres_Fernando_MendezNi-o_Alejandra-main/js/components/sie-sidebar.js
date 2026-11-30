@@ -31,9 +31,27 @@ export class SIESidebar extends SIEElement {
       button:last-child { margin-bottom: 0; }
       button.primary, button:hover { background: var(--blue); color: #fff; }
 
+      @media(max-width: 1024px) {
+        nav > div { padding: 12px 20px; }
+        button { margin-bottom: 6px; padding: 10px 16px; }
+      }
+
       @media(max-width: 900px) {
-        nav > div { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px; }
-        button { flex: 1 1 130px; margin: 0; }
+        nav > div { display: flex; flex-direction: column; gap: 0; padding: 12px; }
+        button { flex: none; width: 100%; margin: 0 0 6px 0; }
+        button:last-child { margin-bottom: 0; }
+      }
+
+      @media(max-width: 768px) {
+        nav { padding: 12px; }
+        nav > div { padding: 10px; gap: 4px; }
+        button { margin-bottom: 4px; padding: 8px 14px; font-size: 13px; }
+      }
+
+      @media(max-width: 600px) {
+        nav { padding: 8px; }
+        nav > div { padding: 8px; }
+        button { margin-bottom: 4px; padding: 6px 12px; font-size: 12px; }
       }
     `);
 
